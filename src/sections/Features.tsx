@@ -180,7 +180,7 @@ export const Features = () => {
       <div className="w-[90%] m-auto md:container py-20 md:py-25 ">
         <GlobalHeading
           title="End-to-End Meeting Intelligence & Automation"
-          subTitle="This isn't just meeting transcription—it's complete execution automation"
+          subTitle="This isnt just meeting transcription its complete execution automation"
         />
 
         <div className="flex flex-col gap-3 lg:flex-row  mt-10">
